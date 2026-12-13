@@ -1,0 +1,22 @@
+# Dependencies & build output
+node_modules/
+dist/
+.vite/
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Legacy HTTrack mirror bundle (runtime assets live in public/ and src/)
+assets/index-*
+assets/tabler-icons*
+assets/fonts/
+assets/dots*
+assets/texture-bg-*
