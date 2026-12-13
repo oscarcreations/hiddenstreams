@@ -79,5 +79,5 @@ export const HERO_MEDIA_CONFIG: {
   posterUrl: string;
 } = {
   videoUrl: null,
-  posterUrl: '/images/hero-studio-real.jpg',
+  posterUrl: '/images/hidden-streams-studio-backdrop.jpg',
 };

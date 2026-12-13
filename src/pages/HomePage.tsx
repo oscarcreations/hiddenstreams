@@ -241,8 +241,8 @@ export const HomePage: React.FC = () => {
               <div className="row g-4 align-items-center position-relative">
                 <div className="col-sm-6">
                   <SafeImage
-                    src="/images/about-studio.jpg"
-                    alt="Hidden Streams studio recording lounge in Ghana"
+                    src="/images/hidden-streams-studio-backdrop.jpg"
+                    alt="Hidden Streams studio set featuring The Unseen Shapes The Seen"
                     fallbackLabel="HIDDEN STREAMS STUDIO"
                     className="w-100 rounded-4"
                     style={{ aspectRatio: '3 / 4', objectFit: 'cover' }}

@@ -92,9 +92,9 @@ main > section:first-child {
   height: 108%;
   object-fit: cover;
   background-size: cover;
-  background-position: center 25%;
-  opacity: 0.34;
-  filter: blur(3px) saturate(1.08);
+  background-position: center 42%;
+  opacity: 0.42;
+  filter: blur(1.5px) saturate(1.1);
   animation: hsHeroDrift 22s ease-in-out infinite alternate;
 }
 

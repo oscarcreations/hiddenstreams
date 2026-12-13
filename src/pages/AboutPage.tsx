@@ -42,11 +42,11 @@ export const AboutPage: React.FC = () => {
 
             <div className="col-lg-6">
               <SafeImage
-                src="/images/about-studio.jpg"
-                alt="Hidden Streams studio recording setup"
+                src="/images/hidden-streams-studio-backdrop.jpg"
+                alt="Hidden Streams studio table and signature brand backdrop"
                 fallbackLabel="HIDDEN STREAMS"
                 className="w-100 rounded-4"
-                style={{ aspectRatio: '4 / 3', objectFit: 'cover' }}
+                style={{ aspectRatio: '1 / 1', objectFit: 'cover' }}
               />
             </div>
           </div>
